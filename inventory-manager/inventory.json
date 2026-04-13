@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1776039581,
+        "nama": "paracetamol",
+        "foto": "https://id-live-01.slatic.net/p/2a73da27f2f5788029b1736126978d96.jpg",
+        "kategori": "tablet"
+    },
+    {
+        "id": 1776039692,
+        "nama": "panadol sirup",
+        "foto": "https://d3bbrrd0qs69m4.cloudfront.net/images/product/apotek_online_k24klik_20201014013748359225_panadol-syr-raspberry-60-ml.jpg",
+        "kategori": "sirup"
+    },
+    {
+        "id": 1776039825,
+        "nama": "vitamin d3",
+        "foto": "https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/swv/swv11510/y/24.jpg",
+        "kategori": "vitamin"
+    },
+    {
+        "id": 1776041740,
+        "nama": "alat kesehatan   ",
+        "foto": "https://res.cloudinary.com/dycihkdzs/image/upload/c_fill,f_auto/cloud/download/cara-beli-alat-kesehatan-untuk-digunakan-di-rumah-05042023-091120.jpg",
+        "kategori": "sirup"
+    },
+    {
+        "id": 1776046019,
+        "nama": " tes",
+        "foto": "https://id-live-01.slatic.net/p/2a73da27f2f5788029b1736126978d96.jpg",
+        "kategori": "sirup"
+    }
+]
